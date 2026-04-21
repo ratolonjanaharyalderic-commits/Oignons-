@@ -1,0 +1,6 @@
+{
+  "name": "Planificateur d'Oignons Mampikony",
+  "description": "Application météo spécialisée pour la culture d'oignons à Mampikony, Madagascar. Déterminez la date de plantation idéale en prédisant la fin de la saison des pluies pour éviter les pertes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
